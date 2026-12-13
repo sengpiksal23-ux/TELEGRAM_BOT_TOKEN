@@ -18,7 +18,7 @@ BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 
 TOKEN = "7755204041:AAE4TL40j1FScU0vUlixVJBXNfcSpi5B2HE"
 
-REGISTER_URL = "https://www.bk8freelancer.com/km-kh/register?affid=48870"
+REGISTER_URL = "https://www.bk8wallet.com/km-kh/register?affid=47840"
 CS_URL = "https://t.me/bk8sports7777"
 
 WELCOME_CAPTION = """
