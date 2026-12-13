@@ -19,6 +19,7 @@ BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 TOKEN = "7755204041:AAE4TL40j1FScU0vUlixVJBXNfcSpi5B2HE"
 
 REGISTER_URL = "https://www.bk8wallet.com/km-kh/register?affid=47840"
+CHANNEL_URL = "https://t.me/BK8lucky_winner"
 CS_URL = "https://t.me/bk8sports7777"
 
 WELCOME_CAPTION = """
@@ -45,9 +46,9 @@ REGISTER_GUIDE_TEXT = """📝 <b>របៀបចុះឈ្មោះ BK8:</b>
 2. បំពេញព័ត៌មានផ្ទាល់ខ្លួនរបស់អ្នក
 3. បញ្ជាក់លេខទូរស័ព្ទរបស់អ្នក
 4. បង្កើតឈ្មោះអ្នកប្រើ និងពាក្យសម្ងាត់
-5. ចុះឈ្ោះជាបញ្ចប់
+5. ចុះឈ្មោះជាបញ្ចប់
 
-បន្ទាប់ពីចុះឈ្ោះជាបញ្ចប់ អ្នកអាចដាក់ប្រាក់ភ្លាមៗ!"""
+បន្ទាប់ពីចុះឈ្មោះជាបញ្ចប់ អ្នកអាចដាក់ប្រាក់ភ្លាមៗ!"""
 
 DEPOSIT_GUIDE_TEXT = """💰 <b>របៀបដាក់ប្រាក់:</b>
 
@@ -140,6 +141,7 @@ def get_main_menu_markup() -> InlineKeyboardMarkup:
         [InlineKeyboardButton("របៀបចុះឈ្មោះ💻", callback_data="register_guide")],
         [InlineKeyboardButton("របៀបដាក់ប្រាក់ 💰", callback_data="deposit_guide")],
         [InlineKeyboardButton("ប្រូម៉ូសិនពិសេស 🎁", callback_data="promo_info")],
+        [InlineKeyboardButton("ឆានែលអ្នកឈ្នះរង្វាន់ 🏆", url=CHANNEL_URL)],
         [InlineKeyboardButton("ផ្នែកសេវាអតិថិជន CS🧑🏼‍💻", url=CS_URL)],
     ]
     return InlineKeyboardMarkup(keyboard)
@@ -148,6 +150,7 @@ def get_main_menu_markup() -> InlineKeyboardMarkup:
 def get_guide_action_markup() -> InlineKeyboardMarkup:
     keyboard = [
         [InlineKeyboardButton("ចុះឈ្មោះ Register ✍🏼", url=REGISTER_URL)],
+        [InlineKeyboardButton("ឆានែលអ្នកឈ្នះរង្វាន់ 🏆", url=CHANNEL_URL)],
         [InlineKeyboardButton("ផ្នែកសេវាអតិថិជន CS🧑🏼‍💻", url=CS_URL)],
     ]
     return InlineKeyboardMarkup(keyboard)
